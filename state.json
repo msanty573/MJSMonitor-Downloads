@@ -157,19 +157,19 @@
    "version": "1.1.3"
   },
   "update-linux-x86_64-deb.json": {
-   "count": 1,
+   "count": 2,
    "id": 794019774,
    "uploaded": "2026-11-26T02:32:46Z",
    "version": "1.1.3"
   },
   "update-linux-x86_64.json": {
-   "count": 1,
+   "count": 2,
    "id": 794026486,
    "uploaded": "2026-11-26T02:35:22Z",
    "version": "1.1.3"
   },
   "update-macos-arm64.json": {
-   "count": 0,
+   "count": 1,
    "id": 802861378,
    "uploaded": "2026-11-28T02:13:51Z",
    "version": "1.1.4"
@@ -181,13 +181,13 @@
    "version": "1.1.4"
   },
   "update-windows-arm64.json": {
-   "count": 1,
+   "count": 2,
    "id": 794008551,
    "uploaded": "2026-11-26T02:28:25Z",
    "version": "1.1.3"
   },
   "update-windows-x64.json": {
-   "count": 1,
+   "count": 2,
    "id": 794013904,
    "uploaded": "2026-11-26T02:30:37Z",
    "version": "1.1.3"
@@ -222,7 +222,7 @@
   {
    "date": "2026-11-30",
    "downloads": 90,
-   "update_checks": 48
+   "update_checks": 53
   }
  ],
  "retired": {
@@ -368,5 +368,5 @@
   }
  },
  "since": "2026-11-25",
- "updated": "2026-11-30T03:33:48+00:00"
+ "updated": "2026-11-30T04:44:49+00:00"
 }
