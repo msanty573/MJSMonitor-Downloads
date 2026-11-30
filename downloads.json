@@ -1,13 +1,14 @@
 {
- "updated": "2026-11-30T19:41:12+00:00",
+ "updated": "2026-11-30T20:20:40+00:00",
  "since": "2026-11-25",
- "downloads": 103,
+ "downloads": 115,
  "by_platform": {
-  "Linux": 57,
-  "Windows": 29,
-  "macOS": 17
+  "Linux": 63,
+  "Windows": 33,
+  "macOS": 19
  },
  "by_version": {
+  "1.2.0": 12,
   "1.1.4": 11,
   "1.1.3": 12,
   "1.1.2": 16,
@@ -17,18 +18,18 @@
   "unknown": 10
  },
  "by_file": {
-  "MJSMonitor-linux-aarch64.tar.gz": 7,
-  "MJSMonitor-linux-x86_64.tar.gz": 7,
-  "MJSMonitor-macOS-arm64.dmg": 6,
-  "MJSMonitor-macOS-x86_64.dmg": 5,
-  "MJSMonitor-Setup-arm64.exe": 5,
-  "MJSMonitor-Setup-x64.exe": 5,
-  "MJSMonitor-windows-arm64-portable.zip": 5,
-  "MJSMonitor-windows-x64-portable.zip": 5,
-  "mjsmonitor.el10.aarch64.rpm": 7,
-  "mjsmonitor.el10.x86_64.rpm": 7,
-  "mjsmonitor.ubuntu.amd64.deb": 5,
-  "mjsmonitor.ubuntu.arm64.deb": 5,
+  "MJSMonitor-linux-aarch64.tar.gz": 8,
+  "MJSMonitor-linux-x86_64.tar.gz": 8,
+  "MJSMonitor-macOS-arm64.dmg": 7,
+  "MJSMonitor-macOS-x86_64.dmg": 6,
+  "MJSMonitor-Setup-arm64.exe": 6,
+  "MJSMonitor-Setup-x64.exe": 6,
+  "MJSMonitor-windows-arm64-portable.zip": 6,
+  "MJSMonitor-windows-x64-portable.zip": 6,
+  "mjsmonitor.el10.aarch64.rpm": 8,
+  "mjsmonitor.el10.x86_64.rpm": 8,
+  "mjsmonitor.ubuntu.amd64.deb": 6,
+  "mjsmonitor.ubuntu.arm64.deb": 6,
   "OmniMonitor-linux-aarch64.tar.gz": 3,
   "OmniMonitor-linux-x86_64.tar.gz": 4,
   "OmniMonitor-macOS-arm64.dmg": 3,
@@ -82,7 +83,7 @@
   },
   {
    "date": "2026-11-30",
-   "downloads": 103,
+   "downloads": 115,
    "update_checks": 70
   }
  ]
