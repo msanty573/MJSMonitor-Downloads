@@ -4,49 +4,49 @@
    "count": 1,
    "id": 811164669,
    "uploaded": "2026-11-30T04:46:59Z",
-   "version": null
+   "version": "1.1.4"
   },
   "MJSMonitor-Setup-x64.exe": {
    "count": 1,
    "id": 811166455,
    "uploaded": "2026-11-30T04:47:24Z",
-   "version": null
+   "version": "1.1.4"
   },
   "MJSMonitor-linux-aarch64.tar.gz": {
    "count": 1,
    "id": 811163172,
    "uploaded": "2026-11-30T04:47:10Z",
-   "version": null
+   "version": "1.1.4"
   },
   "MJSMonitor-linux-x86_64.tar.gz": {
    "count": 1,
    "id": 811165568,
    "uploaded": "2026-11-30T04:47:18Z",
-   "version": null
+   "version": "1.1.4"
   },
   "MJSMonitor-macOS-arm64.dmg": {
-   "count": 2,
-   "id": 802860940,
-   "uploaded": "2026-11-28T02:13:48Z",
-   "version": null
+   "count": 0,
+   "id": 814155388,
+   "uploaded": "2026-11-30T19:41:06Z",
+   "version": "1.2.0"
   },
   "MJSMonitor-macOS-x86_64.dmg": {
    "count": 1,
    "id": 802867760,
    "uploaded": "2026-11-28T02:16:26Z",
-   "version": null
+   "version": "1.1.4"
   },
   "MJSMonitor-windows-arm64-portable.zip": {
    "count": 1,
    "id": 811164668,
    "uploaded": "2026-11-30T04:47:03Z",
-   "version": null
+   "version": "1.1.4"
   },
   "MJSMonitor-windows-x64-portable.zip": {
    "count": 1,
    "id": 811166451,
    "uploaded": "2026-11-30T04:47:25Z",
-   "version": null
+   "version": "1.1.4"
   },
   "OmniMonitor-Setup-arm64.exe": {
    "count": 1,
@@ -100,25 +100,25 @@
    "count": 1,
    "id": 811163170,
    "uploaded": "2026-11-30T04:47:04Z",
-   "version": null
+   "version": "1.1.4"
   },
   "mjsmonitor.el10.x86_64.rpm": {
    "count": 1,
    "id": 811165565,
    "uploaded": "2026-11-30T04:47:15Z",
-   "version": null
+   "version": "1.1.4"
   },
   "mjsmonitor.ubuntu.amd64.deb": {
    "count": 1,
    "id": 811163790,
    "uploaded": "2026-11-30T04:46:26Z",
-   "version": null
+   "version": "1.1.4"
   },
   "mjsmonitor.ubuntu.arm64.deb": {
    "count": 1,
    "id": 811161562,
    "uploaded": "2026-11-30T04:46:02Z",
-   "version": null
+   "version": "1.1.4"
   },
   "omnimonitor.el10.aarch64.rpm": {
    "count": 1,
@@ -148,31 +148,31 @@
    "count": 2,
    "id": 811162862,
    "uploaded": "2026-11-30T04:46:05Z",
-   "version": null
+   "version": "1.2.0"
   },
   "update-linux-aarch64.json": {
    "count": 2,
    "id": 811166078,
    "uploaded": "2026-11-30T04:47:13Z",
-   "version": null
+   "version": "1.2.0"
   },
   "update-linux-x86_64-deb.json": {
    "count": 2,
    "id": 811164037,
    "uploaded": "2026-11-30T04:46:28Z",
-   "version": null
+   "version": "1.2.0"
   },
   "update-linux-x86_64.json": {
    "count": 2,
    "id": 811166536,
    "uploaded": "2026-11-30T04:47:20Z",
-   "version": null
+   "version": "1.2.0"
   },
   "update-macos-arm64.json": {
-   "count": 4,
-   "id": 802861378,
-   "uploaded": "2026-11-28T02:13:51Z",
-   "version": "1.1.4"
+   "count": 0,
+   "id": 814155901,
+   "uploaded": "2026-11-30T19:41:09Z",
+   "version": "1.2.0"
   },
   "update-macos-x86_64.json": {
    "count": 2,
@@ -184,13 +184,13 @@
    "count": 2,
    "id": 811165778,
    "uploaded": "2026-11-30T04:47:06Z",
-   "version": null
+   "version": "1.2.0"
   },
   "update-windows-x64.json": {
    "count": 2,
    "id": 811166891,
    "uploaded": "2026-11-30T04:47:28Z",
-   "version": null
+   "version": "1.2.0"
   }
  },
  "history": [
@@ -253,7 +253,7 @@
    "1.1.0": 2,
    "1.1.2": 1,
    "1.1.3": 1,
-   "unknown": 0
+   "unknown": 2
   },
   "MJSMonitor-macOS-x86_64.dmg": {
    "1.1.0": 2,
@@ -362,6 +362,7 @@
    "1.1.0": 1,
    "1.1.2": 0,
    "1.1.3": 2,
+   "1.1.4": 4,
    "unknown": 0
   },
   "update-macos-x86_64.json": {
@@ -384,5 +385,5 @@
   }
  },
  "since": "2026-11-25",
- "updated": "2026-11-30T19:38:54+00:00"
+ "updated": "2026-11-30T19:41:12+00:00"
 }
