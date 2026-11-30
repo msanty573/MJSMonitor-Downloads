@@ -30,13 +30,12 @@ you own or have permission to monitor.
 
 ## First launch
 
-MJSMonitor isn't signed with a paid Apple or Microsoft developer certificate yet, so the
-first launch shows a warning:
+The Mac download is signed by its maker and checked (notarized) by Apple, so it opens normally. The Windows
+installer isn't signed with a paid Microsoft certificate yet, so Windows shows a warning the first time:
 
-- **Mac:** open the .dmg and drag MJSMonitor to Applications. The first time you open it,
-  macOS says it can't verify the app — click **Done**, then go to **System Settings →
-  Privacy & Security**, scroll down and click **Open Anyway**. (On macOS 12–14 you can
-  also Control-click MJSMonitor, choose **Open**, then **Open** again.)
+- **Mac:** open the .dmg and drag MJSMonitor to Applications. The first time it checks something on your
+  network, macOS asks whether MJSMonitor may find devices on your local network — click **Allow**. If you save
+  email or webhook passwords, click **Always Allow** when macOS asks about the keychain.
 - **Windows:** if SmartScreen says "Windows protected your PC", click **More info →
   Run anyway**.
 - **Linux:** install the .deb (`sudo apt install ./mjsmonitor.ubuntu.*.deb`) or the RPM (`sudo dnf install ./mjsmonitor.el10.*.rpm`), or extract
