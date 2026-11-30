@@ -1,0 +1,11 @@
+Origin: MJSMonitor
+Label: MJSMonitor
+Date: Mon, 30 Nov 2026 20:29:37 UTC
+Architectures: amd64 arm64
+Description: MJSMonitor apt repository
+MD5Sum:
+ b3917944cc69af088e92de7d77f9aa24 1900 Packages
+ 93e9a731fdd38a6dd8a40cc1e8359231 745 Packages.gz
+SHA256:
+ 78b58457e83990e3abd97f83c4a6404ee9598ab80b8bcb328c8d031cf37fa991 1900 Packages
+ 4597f0897cc29a96e32012b629ccaa0fd2148cb5d475ef02d4bfc8ed370bb490 745 Packages.gz

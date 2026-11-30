@@ -1,0 +1,42 @@
+Package: mjsmonitor
+Version: 1.2.1-1
+Architecture: amd64
+Maintainer: MJS Applications <support@mjsapps.net>
+Installed-Size: 227241
+Depends: libc6 (>= 2.43), libfontconfig1, libfreetype6, libxkbcommon0, libxkbcommon-x11-0, libxcb-cursor0, libxcb-icccm4, libxcb-keysyms1, libegl1, libgl1, hicolor-icon-theme
+Breaks: omnimonitor (<< 1.2.1-1)
+Replaces: omnimonitor (<< 1.2.1-1)
+Filename: ./mjsmonitor-1.2.1-1.ubuntu.amd64.deb
+Size: 71303440
+MD5sum: 979c9d43cee8a5ae98428a8b13d0beda
+SHA1: 4992b95dfab3cb12eb3c780f220fccc1d7299a83
+SHA256: ccd596b5581c6445714008953e9db1aefc943b07c9cc996e6c5628f96581f02e
+Section: net
+Priority: optional
+Homepage: https://mjsapps.net/mjsmonitor/
+Description: Watch your servers, services and websites
+ MJSMonitor checks the devices, services and websites you choose and shows
+ each one red, yellow or green, alerts you by notification, email, Teams,
+ Slack, Discord or ntfy when something goes down, and keeps the history.
+
+Package: mjsmonitor
+Version: 1.2.1-1
+Architecture: arm64
+Maintainer: MJS Applications <support@mjsapps.net>
+Installed-Size: 232044
+Depends: libc6 (>= 2.43), libfontconfig1, libfreetype6, libxkbcommon0, libxkbcommon-x11-0, libxcb-cursor0, libxcb-icccm4, libxcb-keysyms1, libegl1, libgl1, hicolor-icon-theme
+Breaks: omnimonitor (<< 1.2.1-1)
+Replaces: omnimonitor (<< 1.2.1-1)
+Filename: ./mjsmonitor-1.2.1-1.ubuntu.arm64.deb
+Size: 67299160
+MD5sum: a99bdb4369c7564a003754d272e7a84b
+SHA1: 3e1775bd96a46e200fa729f48d011eaef5321b40
+SHA256: 421c4c3e6b1cd086718b6a9ad946ed91bf46e570ee3eab0b4b6f0cd28cbbc557
+Section: net
+Priority: optional
+Homepage: https://mjsapps.net/mjsmonitor/
+Description: Watch your servers, services and websites
+ MJSMonitor checks the devices, services and websites you choose and shows
+ each one red, yellow or green, alerts you by notification, email, Teams,
+ Slack, Discord or ntfy when something goes down, and keeps the history.
+
