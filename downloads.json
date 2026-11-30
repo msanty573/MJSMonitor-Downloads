@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T03:49:38+00:00",
+ "updated": "2026-11-30T03:33:48+00:00",
  "since": "2026-11-25",
  "downloads": 90,
  "by_platform": {
@@ -76,6 +76,11 @@
   },
   {
    "date": "2026-11-29",
+   "downloads": 90,
+   "update_checks": 48
+  },
+  {
+   "date": "2026-11-30",
    "downloads": 90,
    "update_checks": 48
   }
