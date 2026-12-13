@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-13T01:20:32+00:00",
+ "updated": "2026-12-13T14:40:50+00:00",
  "since": "2026-11-25",
- "downloads": 128,
+ "downloads": 140,
  "by_platform": {
-  "Linux": 69,
-  "Windows": 37,
-  "macOS": 22
+  "Linux": 75,
+  "Windows": 41,
+  "macOS": 24
  },
  "by_version": {
-  "1.2.1": 13,
+  "1.2.1": 25,
   "1.2.0": 12,
   "1.1.4": 11,
   "1.1.3": 12,
@@ -19,18 +19,18 @@
   "unknown": 10
  },
  "by_file": {
-  "MJSMonitor-linux-aarch64.tar.gz": 9,
-  "MJSMonitor-linux-x86_64.tar.gz": 9,
-  "MJSMonitor-macOS-arm64.dmg": 9,
-  "MJSMonitor-macOS-x86_64.dmg": 7,
-  "MJSMonitor-Setup-arm64.exe": 7,
-  "MJSMonitor-Setup-x64.exe": 7,
-  "MJSMonitor-windows-arm64-portable.zip": 7,
-  "MJSMonitor-windows-x64-portable.zip": 7,
-  "mjsmonitor.el10.aarch64.rpm": 9,
-  "mjsmonitor.el10.x86_64.rpm": 9,
-  "mjsmonitor.ubuntu.amd64.deb": 7,
-  "mjsmonitor.ubuntu.arm64.deb": 7,
+  "MJSMonitor-linux-aarch64.tar.gz": 10,
+  "MJSMonitor-linux-x86_64.tar.gz": 10,
+  "MJSMonitor-macOS-arm64.dmg": 10,
+  "MJSMonitor-macOS-x86_64.dmg": 8,
+  "MJSMonitor-Setup-arm64.exe": 8,
+  "MJSMonitor-Setup-x64.exe": 8,
+  "MJSMonitor-windows-arm64-portable.zip": 8,
+  "MJSMonitor-windows-x64-portable.zip": 8,
+  "mjsmonitor.el10.aarch64.rpm": 10,
+  "mjsmonitor.el10.x86_64.rpm": 10,
+  "mjsmonitor.ubuntu.amd64.deb": 8,
+  "mjsmonitor.ubuntu.arm64.deb": 8,
   "OmniMonitor-linux-aarch64.tar.gz": 3,
   "OmniMonitor-linux-x86_64.tar.gz": 4,
   "OmniMonitor-macOS-arm64.dmg": 3,
@@ -44,16 +44,16 @@
   "omnimonitor.ubuntu.amd64.deb": 3,
   "omnimonitor.ubuntu.arm64.deb": 3
  },
- "update_checks": 73,
+ "update_checks": 81,
  "update_checks_by_file": {
-  "update-linux-aarch64-deb.json": 7,
-  "update-linux-aarch64.json": 8,
-  "update-linux-x86_64-deb.json": 8,
-  "update-linux-x86_64.json": 13,
-  "update-macos-arm64.json": 13,
-  "update-macos-x86_64.json": 8,
-  "update-windows-arm64.json": 7,
-  "update-windows-x64.json": 9
+  "update-linux-aarch64-deb.json": 8,
+  "update-linux-aarch64.json": 9,
+  "update-linux-x86_64-deb.json": 9,
+  "update-linux-x86_64.json": 14,
+  "update-macos-arm64.json": 14,
+  "update-macos-x86_64.json": 9,
+  "update-windows-arm64.json": 8,
+  "update-windows-x64.json": 10
  },
  "note": "downloads = installers and packages downloaded from the downloads page (not installs from the dnf/apt repositories); update_checks = times an installed copy checked for updates",
  "history": [
@@ -149,8 +149,8 @@
   },
   {
    "date": "2026-12-13",
-   "downloads": 128,
-   "update_checks": 73
+   "downloads": 140,
+   "update_checks": 81
   }
  ]
 }

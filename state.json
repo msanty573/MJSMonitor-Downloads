@@ -1,49 +1,49 @@
 {
  "assets": {
   "MJSMonitor-Setup-arm64.exe": {
-   "count": 1,
+   "count": 2,
    "id": 814308494,
    "uploaded": "2026-11-30T20:24:58Z",
    "version": "1.2.1"
   },
   "MJSMonitor-Setup-x64.exe": {
-   "count": 1,
+   "count": 2,
    "id": 814309785,
    "uploaded": "2026-11-30T20:25:21Z",
    "version": "1.2.1"
   },
   "MJSMonitor-linux-aarch64.tar.gz": {
-   "count": 1,
+   "count": 2,
    "id": 814306834,
    "uploaded": "2026-11-30T20:25:09Z",
    "version": "1.2.1"
   },
   "MJSMonitor-linux-x86_64.tar.gz": {
-   "count": 1,
+   "count": 2,
    "id": 814310556,
    "uploaded": "2026-11-30T20:25:37Z",
    "version": "1.2.1"
   },
   "MJSMonitor-macOS-arm64.dmg": {
-   "count": 2,
+   "count": 3,
    "id": 814302441,
    "uploaded": "2026-11-30T20:23:09Z",
    "version": "1.2.1"
   },
   "MJSMonitor-macOS-x86_64.dmg": {
-   "count": 1,
+   "count": 2,
    "id": 814312144,
    "uploaded": "2026-11-30T20:26:05Z",
    "version": "1.2.1"
   },
   "MJSMonitor-windows-arm64-portable.zip": {
-   "count": 1,
+   "count": 2,
    "id": 814308499,
    "uploaded": "2026-11-30T20:25:00Z",
    "version": "1.2.1"
   },
   "MJSMonitor-windows-x64-portable.zip": {
-   "count": 1,
+   "count": 2,
    "id": 814309775,
    "uploaded": "2026-11-30T20:25:22Z",
    "version": "1.2.1"
@@ -97,25 +97,25 @@
    "version": "1.0.1"
   },
   "mjsmonitor.el10.aarch64.rpm": {
-   "count": 1,
+   "count": 2,
    "id": 814306831,
    "uploaded": "2026-11-30T20:24:59Z",
    "version": "1.2.1"
   },
   "mjsmonitor.el10.x86_64.rpm": {
-   "count": 1,
+   "count": 2,
    "id": 814310555,
    "uploaded": "2026-11-30T20:25:36Z",
    "version": "1.2.1"
   },
   "mjsmonitor.ubuntu.amd64.deb": {
-   "count": 1,
+   "count": 2,
    "id": 814308402,
    "uploaded": "2026-11-30T20:24:53Z",
    "version": "1.2.1"
   },
   "mjsmonitor.ubuntu.arm64.deb": {
-   "count": 1,
+   "count": 2,
    "id": 814305578,
    "uploaded": "2026-11-30T20:24:05Z",
    "version": "1.2.1"
@@ -145,49 +145,49 @@
    "version": "1.0.1"
   },
   "update-linux-aarch64-deb.json": {
-   "count": 0,
+   "count": 1,
    "id": 814306136,
    "uploaded": "2026-11-30T20:24:08Z",
    "version": "1.2.1"
   },
   "update-linux-aarch64.json": {
-   "count": 0,
+   "count": 1,
    "id": 814309562,
    "uploaded": "2026-11-30T20:25:11Z",
    "version": "1.2.1"
   },
   "update-linux-x86_64-deb.json": {
-   "count": 0,
+   "count": 1,
    "id": 814308786,
    "uploaded": "2026-11-30T20:24:56Z",
    "version": "1.2.1"
   },
   "update-linux-x86_64.json": {
-   "count": 0,
+   "count": 1,
    "id": 814311075,
    "uploaded": "2026-11-30T20:25:40Z",
    "version": "1.2.1"
   },
   "update-macos-arm64.json": {
-   "count": 2,
+   "count": 3,
    "id": 814303135,
    "uploaded": "2026-11-30T20:23:12Z",
    "version": "1.2.1"
   },
   "update-macos-x86_64.json": {
-   "count": 1,
+   "count": 2,
    "id": 814312682,
    "uploaded": "2026-11-30T20:26:08Z",
    "version": "1.2.1"
   },
   "update-windows-arm64.json": {
-   "count": 0,
+   "count": 1,
    "id": 814309102,
    "uploaded": "2026-11-30T20:25:03Z",
    "version": "1.2.1"
   },
   "update-windows-x64.json": {
-   "count": 0,
+   "count": 1,
    "id": 814310291,
    "uploaded": "2026-11-30T20:25:25Z",
    "version": "1.2.1"
@@ -286,8 +286,8 @@
   },
   {
    "date": "2026-12-13",
-   "downloads": 128,
-   "update_checks": 73
+   "downloads": 140,
+   "update_checks": 81
   }
  ],
  "retired": {
@@ -482,5 +482,5 @@
   }
  },
  "since": "2026-11-25",
- "updated": "2026-12-13T01:20:32+00:00"
+ "updated": "2026-12-13T14:40:50+00:00"
 }
