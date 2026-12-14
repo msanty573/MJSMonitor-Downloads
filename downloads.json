@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-13T14:40:50+00:00",
+ "updated": "2026-12-14T05:46:16+00:00",
  "since": "2026-11-25",
- "downloads": 140,
+ "downloads": 141,
  "by_platform": {
   "Linux": 75,
-  "Windows": 41,
+  "Windows": 42,
   "macOS": 24
  },
  "by_version": {
-  "1.2.1": 25,
+  "1.2.1": 26,
   "1.2.0": 12,
   "1.1.4": 11,
   "1.1.3": 12,
@@ -24,7 +24,7 @@
   "MJSMonitor-macOS-arm64.dmg": 10,
   "MJSMonitor-macOS-x86_64.dmg": 8,
   "MJSMonitor-Setup-arm64.exe": 8,
-  "MJSMonitor-Setup-x64.exe": 8,
+  "MJSMonitor-Setup-x64.exe": 9,
   "MJSMonitor-windows-arm64-portable.zip": 8,
   "MJSMonitor-windows-x64-portable.zip": 8,
   "mjsmonitor.el10.aarch64.rpm": 10,
@@ -150,6 +150,11 @@
   {
    "date": "2026-12-13",
    "downloads": 140,
+   "update_checks": 81
+  },
+  {
+   "date": "2026-12-14",
+   "downloads": 141,
    "update_checks": 81
   }
  ]
