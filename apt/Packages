@@ -1,0 +1,38 @@
+Package: mjsmonitor
+Version: 1.2.2-1
+Architecture: arm64
+Maintainer: MJS Applications <support@mjsapps.net>
+Installed-Size: 231985
+Depends: libc6 (>= 2.43), libfontconfig1, libfreetype6, libxkbcommon0, libxkbcommon-x11-0, libxcb-cursor0, libxcb-icccm4, libxcb-keysyms1, libegl1, libgl1, hicolor-icon-theme
+Filename: ./mjsmonitor-1.2.2-1.ubuntu.arm64.deb
+Size: 67305784
+MD5sum: 7bd40c2e4029dd920d16998db05323f3
+SHA1: f8ae76ee5d9d7d8b8bd5766df032abe5e6736957
+SHA256: de56605481849bd5a4b5b48122ad1df5d07e60f087cc9dae802e07f9a269f129
+Section: net
+Priority: optional
+Homepage: https://mjsapps.net/mjsmonitor/
+Description: Watch your servers, services and websites
+ MJSMonitor checks the devices, services and websites you choose and shows
+ each one red, yellow or green, alerts you by notification, email, Teams,
+ Slack, Discord or ntfy when something goes down, and keeps the history.
+
+Package: mjsmonitor
+Version: 1.2.2-1
+Architecture: amd64
+Maintainer: MJS Applications <support@mjsapps.net>
+Installed-Size: 227250
+Depends: libc6 (>= 2.43), libfontconfig1, libfreetype6, libxkbcommon0, libxkbcommon-x11-0, libxcb-cursor0, libxcb-icccm4, libxcb-keysyms1, libegl1, libgl1, hicolor-icon-theme
+Filename: ./mjsmonitor-1.2.2-1.ubuntu.amd64.deb
+Size: 71304184
+MD5sum: 8fbb47090777f51252dfc4638f84c61c
+SHA1: b21b38160c4367cf20849406488383053af3670a
+SHA256: 046ddfec70b7ae4d8442a3397e5b95791de066540b637ac4d1d7d2083337e6ab
+Section: net
+Priority: optional
+Homepage: https://mjsapps.net/mjsmonitor/
+Description: Watch your servers, services and websites
+ MJSMonitor checks the devices, services and websites you choose and shows
+ each one red, yellow or green, alerts you by notification, email, Teams,
+ Slack, Discord or ntfy when something goes down, and keeps the history.
+
