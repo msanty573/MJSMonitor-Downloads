@@ -31,13 +31,13 @@ you own or have permission to monitor.
 ## First launch
 
 The Mac download is signed by its maker and checked (notarized) by Apple, so it opens normally. The Windows
-installer isn't signed with a paid Microsoft certificate yet, so Windows shows a warning the first time:
+program and installer are signed by their publisher, Michael Santy:
 
 - **Mac:** open the .dmg and drag MJSMonitor to Applications. The first time it checks something on your
   network, macOS asks whether MJSMonitor may find devices on your local network — click **Allow**. If you save
   email or webhook passwords, click **Always Allow** when macOS asks about the keychain.
-- **Windows:** if SmartScreen says "Windows protected your PC", click **More info →
-  Run anyway**.
+- **Windows:** run the installer. If SmartScreen still says "Windows protected your PC" for a new release, click
+  **More info**, check that the publisher is **Michael Santy**, then click **Run anyway**.
 - **Linux:** install the .deb (`sudo apt install ./mjsmonitor.ubuntu.*.deb`) or the RPM (`sudo dnf install ./mjsmonitor.el10.*.rpm`), or extract
   the tar.gz and run `./install.sh`. To get RPM updates through dnf, add the repository once:
 
